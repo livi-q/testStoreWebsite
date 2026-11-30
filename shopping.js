@@ -34,6 +34,7 @@ stocks.forEach(function(item){
     const thign = document.createElement('a')
     thign.classList.add('card');
     thign.dataset.item= `${item.Die}`
+    thign.dataset.category= `${item.category}`
 
     thign.innerHTML=`<img src=${item.img} class="itemImage">
         <p class="itemName">${item.Die} °•*➜$${item.price.toFixed(2)}</p>`
@@ -217,3 +218,25 @@ function getTotal(cart){
     total = temporary
     return total.toFixed(2)
 }
+
+function  sort(desricption){
+    console.log(cards)
+    Array.from(cards).forEach((card)=>{
+        let categor = card.dataset.category
+        console.log(categor)
+        // if (!(categor.search(desricption) === -1)){
+        //     card.display = "none"
+            
+        // }
+    })
+    
+    console.log(`Search results for ${desricption}`)
+}
+
+const fiolters = document.getElementsByClassName('filterbtn')
+
+Array.from(fiolters).forEach(function(btn){
+    btn.addEventListener("click", ()=>{
+        sort(btn.getAttribute("data-id"))
+    })
+});
