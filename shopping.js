@@ -50,7 +50,7 @@ let cards = document.getElementsByClassName("card")
 if (cards) {
     Array.from(cards).forEach(function(card1){
         let x = stocks.find(({Die}) => Die === card1.dataset.item)
-        if (!(card1.dataset.item)){
+        if (!(x)){
             return
         }
 
@@ -220,14 +220,19 @@ function getTotal(cart){
 }
 
 function  sort(desricption){
-    console.log(cards)
     Array.from(cards).forEach((card)=>{
-        let categor = card.dataset.category
-        console.log(categor)
-        // if (!(categor.search(desricption) === -1)){
-        //     card.display = "none"
-            
-        // }
+        let categor = card.dataset.category;
+        
+        if (categor) {
+            if (categor.search(desricption) === -1){
+                card.style.display = "none"
+
+                console.log("hidden")
+            } else {
+                card.style.display = "flex"
+            }
+        }
+        
     })
     
     console.log(`Search results for ${desricption}`)
@@ -240,3 +245,12 @@ Array.from(fiolters).forEach(function(btn){
         sort(btn.getAttribute("data-id"))
     })
 });
+
+
+const allbtn = document.getElementById("nofilter")
+allbtn.addEventListener("click", ()=>{
+    Array.from(cards).forEach((card)=>{
+        card.style.display = "flex"
+
+    })
+})
