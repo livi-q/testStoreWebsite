@@ -168,12 +168,14 @@ function  remoivcat(cart, item){
     let numero = document.getElementById("numero")
     if (cart[Die].amount == 1){
         numero.innerHTML = `0`
+        itemFound.stock += 1
         delete cart[Die]
         console.log(cart)
         return
     }
     cart[Die] ? cart[Die].amount -=1 : null;
     numero.innerHTML = cart[Die].amount
+    itemFound.stock += 1
     console.log(cart)
     
     //cart.push({Die : itemFound.Die, amount: 1, price: itemFound.price})
