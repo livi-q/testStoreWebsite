@@ -1,28 +1,29 @@
 let stocks = [
-{ Die: "Frazzetto extremely glasses", price: 1.00, category: "human, Frazzetto", img : "itemImage/glasses.jpg", clicks: 0},
-{ Die : "Frazzetto skin (unethically sourced)", price: 900.00, category: "human, Frazzetto", img : "itemImage/skin.png", clicks: 0},
-{ Die : "Frazzetto right eyeball", price: 8.00, category: "human, Frazzetto", img : "itemImage/FeyeR.png", clicks: 0},
-{ Die : "Frazzetto teeth (good condition)", price: 1.00, category: "human, Frazzetto", img : "itemImage/fTeeth.png", clicks: 0},
-{ Die : "Frazzetto left eyeball", price: 102.00, category: "human, Frazzetto", img : "itemImage/FeyeL.png", clicks: 0},
-{ Die : "Frazzetto bubble tea ", price: 6.50, category: "disease, food, Frazzetto,", img : "itemImage/fBoba.png", clicks: 0},
-{ Die : "We're playing Magic after school today", price: 0.50, category: "chud", img : "itemImage/magic.png", clicks: 0},
-{ Die : "lmaooooooo wth ", price: 30.90, category: "chud, Frazzetto", img : "itemImage/lmaoWth.png", clicks: 0},
-{ Die : "Ella Sock (Shoe not included)", price: 7.00, category: "clothes", img : "itemImage/socks.png", clicks: 0},
-{ Die : "Whalen missing hair", price: 0.01, category: "human, chud, clothes, Whalen", img : "itemImage/wMissingHair.png", clicks: 0},
-{ Die : "Whalen bald patch", price: -20.99, category: "human, chud, clothes, Whalen", img : "itemImage/wbaldPatch.png", clicks: 0},
-{ Die : "Whalen address from eva", price: 50.00, category: "chud", img : "itemImage/whouse.jpg", clicks: 0},
-{ Die : "Poopyshoes ella", price: 200.00, category: "clothes", img : "itemImage/ellashoe.jpg", clicks: 0},
-{ Die : "Ella J adoption", price: 12.26, category: "human", img : "itemImage/ella.png", clicks: 0},
-{ Die : "Mia L adoption", price: 100.04, category: "human", img : "itemImage/mia.png", clicks: 0},
-{ Die : "Eva's Dog Pheobe", price: 89.00, category: "human, food", img : "itemImage/evadog.jpg", clicks: 0},
-{ Die : "fermented black beans", price: 0.00, category: "human, food", img : "itemImage/elio.png", clicks: 0},
-{ Die : "Oliver (white cat) pelt", price: 18000.00, category: "clothes", img : "itemImage/oliver.png", clicks: 0},
-{ Die : "Virulent Entity", price: 10.06, category: "chud, disease, human, food", img : "itemImage/entity.png", clicks: 0},
-{ Die : "Toxoplasmosis", price: 4.89, category: "food", img : "itemImage/toxoplasmosis.jpg", clicks: 0},
-{ Die : "Litterbox nerds cluster", price: 28.88, category: "food", img : "itemImage/litterboxNerds.jpg", clicks: 0},
-{ Die : "Used sanitary paper", price: 67.00, category: "clothes, food", img : "itemImage/usedtp.jpg", clicks: 0},
-{ Die : "Joann chocolate (lightly used)", price: 380.41, category: "food", img : "itemImage/joannChoco.jpg", clicks: 0},
-{ Die : "Cooking Tree", price: 100000000.00, category: "food", img : "itemImage/cookingtree.png", clicks: 0},
+{ Die: "Frazzetto extremely unstylish glasses", price: 1.00, category: "human, clothes, Frazzetto", img : "itemImage/glasses.jpg", stock: 0},
+{ Die : "Frazzetto skin (unethically sourced)", price: 900.00, category: "human, Frazzetto", img : "itemImage/skin.png", stock: 0},
+{ Die : "Frazzetto right eyeball", price: 8.00, category: "human, Frazzetto", img : "itemImage/FeyeR.png", stock: 0},
+{ Die : "Frazzetto teeth (good condition)", price: 1.00, category: "human, Frazzetto", img : "itemImage/fTeeth.png", stock: 0},
+{ Die : "Frazzetto left eyeball", price: 102.00, category: "human, Frazzetto", img : "itemImage/FeyeL.png", stock: 0},
+{ Die : "Frazzetto bubble tea ", price: 6.50, category: "disease, food, Frazzetto,", img : "itemImage/fBoba.png", stock: 0},
+{ Die : "We're playing Magic after school today", price: 0.50, category: "chud", img : "itemImage/magic.png", stock: 0},
+{ Die : "lmaooooooo wth ", price: 30.90, category: "chud, Frazzetto", img : "itemImage/lmaoWth.png", stock: 0},
+{ Die : "Ella Sock (Shoe not included)", price: 7.00, category: "clothes", img : "itemImage/socks.png", stock: 0},
+{ Die : "Whalen missing hair", price: 0.01, category: "human, chud, clothes, Whalen", img : "itemImage/wMissingHair.png", stock: 0},
+{ Die : "Whalen bald patch", price: -20.99, category: "human, chud, clothes, Whalen", img : "itemImage/wbaldPatch.png", stock: 0},
+{ Die : "Whalen address from eva", price: 50.00, category: "chud", img : "itemImage/whouse.jpg", stock: 0},
+{ Die : "Poopyshoes ella", price: 200.00, category: "clothes", img : "itemImage/ellashoe.jpg", stock: 0},
+{ Die : "Ella J adoption", price: 12.26, category: "human", img : "itemImage/ella.png", stock: 1},
+{ Die : "Mia L adoption", price: 100.04, category: "human", img : "itemImage/mia.png", stock: 1},
+{ Die : "Eva's Dog Pheobe", price: 89.00, category: "human, food", img : "itemImage/evadog.jpg", stock: 0},
+{ Die : "fermented black beans", price: 0.00, category: "human, food", img : "itemImage/elio.png", stock: 0},
+{ Die : "Oliver (white cat) pelt", price: 18000.00, category: "clothes", img : "itemImage/oliver.png", stock: 0},
+{ Die : "Virulent Entity", price: 10.06, category: "chud, disease, human, food", img : "itemImage/entity.png", stock: 1},
+{ Die : "Rat", price: 0.07, category: "chud, human", img : "itemImage/rat.jpg", stock: 0},
+{ Die : "Toxoplasmosis", price: 4.89, category: "food", img : "itemImage/toxoplasmosis.jpg", stock: 1000},
+{ Die : "Litterbox nerds cluster", price: 28.88, category: "food", img : "itemImage/litterboxNerds.jpg", stock: 27},
+{ Die : "Used sanitary paper", price: 67.00, category: "clothes, food", img : "itemImage/usedtp.jpg", stock: 75},
+{ Die : "Joann chocolate (lightly used)", price: 380.41, category: "food", img : "itemImage/joannChoco.jpg", stock: 2},
+{ Die : "Cooking Tree", price: 100000000.00, category: "food", img : "itemImage/cookingtree.png", stock: 1},
 ]
 let cart = {
     // item : {Die : "Item Name", amount: "Amount", price: 0},
@@ -125,13 +126,30 @@ function  adcat(cart, item){
     if (itemFound){console.log(itemFound.Die)} else {return "Nothing Added";}
     
     let title = itemFound.Die
+    let numero = document.getElementById("numero")
+    // actually changes the cart in java sipt
+    if (itemFound.stock == 0){
+        numero.innerHTML = `Out of stock`
+        numero.style.color = `red`
+        setTimeout( // a delayd
+            ()=> { 
+                if (cart[title].amount < 1)  {
+                    numero.innerHTML = `0`}
+                else{
+                numero.innerHTML = cart[title].amount}
+                numero.style.color = `#4D3D38`;} ,2000)
+        return
+    }
     cart[title]? cart[title].amount +=1: cart[title]= {Die : itemFound.Die, amount: 1, price: itemFound.price}
+    itemFound.stock -= 1
     //cart.push({Die : itemFound.Die, amount: 1, price: itemFound.price})
     // Object.entries(cart).forEach(([key, element]) => {
     //     console.log(element)
     // })   
+
+    // This updating the html
     console.log(cart)
-    let numero = document.getElementById("numero")
+    
     if (cart[title].amount < 1)  {
         numero.innerHTML = `0`
         
